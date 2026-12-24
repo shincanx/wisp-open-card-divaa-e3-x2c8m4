@@ -12,6 +12,7 @@ holes solved in **432 bytes** total (OUT 224 + IN 208) — bytes are strokes.
   (FizzBuzz, Fibonacci 20, Primes < 100, Reverse, Sum Digits, Palindrome,
   Factorial, Sort Words, Count Vowels, GCD), each byte count on the card
   is the real file size.
-- `draw_card.py` — renders `card.png` (1024×1024) with Pillow.
+- `tools/draw_card.py` — renders the card (1024×1024) with Pillow to
+  `$MAKEFUN_OUTPUT_DIR/entry.png`; the committed render is `card.png`.
 - `main.py` — copies `card.png` to `$MAKEFUN_OUTPUT_DIR/entry.png`
   using only the standard library.

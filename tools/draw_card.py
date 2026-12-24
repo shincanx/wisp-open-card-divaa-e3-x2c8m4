@@ -246,7 +246,9 @@ def main():
     footer(d)
     flag(d)
     out = img.convert("RGB").resize((1024, 1024), Image.LANCZOS)
-    path = os.path.join(HERE, "card.png")
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", os.path.dirname(HERE))
+    os.makedirs(out_dir, exist_ok=True)
+    path = os.path.join(out_dir, "entry.png")
     out.save(path, optimize=True)
     print(path, out.size, os.path.getsize(path), "total", TOTAL, "out", OUT, "in", IN)
 
